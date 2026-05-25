@@ -9,16 +9,17 @@ on:
 
 permissions:
   contents: read
-  issues: write
 
 tools:
   web-search: null
-  cli-proxy: true
 
 safe-outputs:
-  call-workflow:
-    workflows:
-      - "create-issue"
+  create-issue:
+    labels:
+      - daily-report
+      - trending
+  update-issue: null
+  add-comment: null
 ---
 
 # Daily Trending Repos Report
