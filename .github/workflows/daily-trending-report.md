@@ -12,15 +12,13 @@ permissions:
   issues: write
 
 tools:
-  - web-search
-  - github-issues
+  web-search: null
+  cli-proxy: true
 
 safe-outputs:
-  - type: issue
-    title-pattern: "^Trending Repos Report —"
-    labels:
-      - daily-report
-      - trending
+  add-reviewer: null
+  call-workflow: null
+  update-pull-request: null
 ---
 
 # Daily Trending Repos Report
