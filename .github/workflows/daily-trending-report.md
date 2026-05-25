@@ -16,9 +16,9 @@ tools:
   cli-proxy: true
 
 safe-outputs:
-  add-reviewer: null
-  call-workflow: null
-  update-pull-request: null
+  call-workflow:
+    workflows:
+      - "create-issue"
 ---
 
 # Daily Trending Repos Report
