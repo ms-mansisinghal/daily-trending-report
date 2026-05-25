@@ -2,7 +2,7 @@
 name: Daily Trending Repos Report
 description: Fetches trending GitHub repositories daily and posts a structured report as a GitHub Issue.
 
-triggers:
+on:
   schedule:
     - cron: "0 8 * * *" # Runs daily at 8:00 AM UTC
   workflow_dispatch: {}
